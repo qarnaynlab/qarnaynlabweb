@@ -1,13 +1,14 @@
 import type { ReactNode } from "react";
-import { ExternalLink } from "../components/icons";
-import { CONTACT_EMAIL, LINKEDIN_URL, X_URL } from "../seo";
+import { ExternalLink, GitHubIcon, LinkedInIcon, XIcon } from "../components/icons";
+import { CONTACT_EMAIL, GITHUB_URL, LINKEDIN_URL, X_URL } from "../seo";
 import { FAQS } from "../data";
 
 /** Answers as shown on the page; the last one carries links. Text matches FAQS (used for structured data). */
 const ANSWERS: ReactNode[] = [
   ...FAQS.slice(0, -1).map(([, a]) => a),
   <>
-    Follow <ExternalLink href={X_URL}>@qarnaynlab on X</ExternalLink> and <ExternalLink href={LINKEDIN_URL}>Qarnayn Lab on LinkedIn</ExternalLink>, or write to{" "}
+    Follow <ExternalLink href={X_URL}>@qarnaynlab on X</ExternalLink>, <ExternalLink href={LINKEDIN_URL}>Qarnayn Lab on LinkedIn</ExternalLink> and{" "}
+    <ExternalLink href={GITHUB_URL}>qarnaynlab on GitHub</ExternalLink>, or write to{" "}
     <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
   </>,
 ];
@@ -68,8 +69,15 @@ export function Contact() {
           </ExternalLink>
         </div>
         <div className="socials" data-r>
-          <ExternalLink href={X_URL}>X · @qarnaynlab</ExternalLink>
-          <ExternalLink href={LINKEDIN_URL}>LinkedIn · Qarnayn Lab</ExternalLink>
+          <a href={X_URL} target="_blank" rel="noopener" aria-label="Qarnayn Lab on X (opens in a new tab)">
+            <XIcon />
+          </a>
+          <a href={LINKEDIN_URL} target="_blank" rel="noopener" aria-label="Qarnayn Lab on LinkedIn (opens in a new tab)">
+            <LinkedInIcon />
+          </a>
+          <a href={GITHUB_URL} target="_blank" rel="noopener" aria-label="Qarnayn Lab on GitHub (opens in a new tab)">
+            <GitHubIcon />
+          </a>
         </div>
       </div>
     </section>

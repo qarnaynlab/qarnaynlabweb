@@ -1,4 +1,4 @@
-import { CONTACT_EMAIL, HOME_DESCRIPTION, LINKEDIN_URL, SITE_NAME, SITE_URL, SV_DESCRIPTION, X_URL } from "../seo";
+import { CONTACT_EMAIL, GITHUB_URL, HOME_DESCRIPTION, LINKEDIN_URL, SITE_NAME, SITE_URL, SV_DESCRIPTION, X_URL } from "../seo";
 import { FAQS, TEAM } from "../data";
 
 /** schema.org data for search engines. Only facts the pages themselves state (no ratings, prices or reviews). */
@@ -25,7 +25,7 @@ export function OrganizationJsonLd() {
             email: CONTACT_EMAIL,
             slogan: "Sabab → Ẹ̀rí: from the means to the proof",
             address: { "@type": "PostalAddress", addressLocality: "Osogbo", addressCountry: "NG" },
-            sameAs: [X_URL, LINKEDIN_URL],
+            sameAs: [X_URL, LINKEDIN_URL, GITHUB_URL],
             founder: { "@type": "Person", name: TEAM[0].name, sameAs: [TEAM[0].linkedin, TEAM[0].x] },
             member: TEAM.map((p) => ({ "@type": "Person", name: p.name, jobTitle: p.role, sameAs: [p.linkedin, p.x].filter(Boolean) })),
           },

@@ -16,6 +16,7 @@ export const SITE_NAME = "Qarnayn Lab";
 export const CONTACT_EMAIL = "qarnaynlabs@gmail.com";
 export const X_URL = "https://x.com/qarnaynlab";
 export const LINKEDIN_URL = "https://www.linkedin.com/company/qarnaynlab";
+export const GITHUB_URL = "https://github.com/qarnaynlab";
 
 export const HOME_TITLE = "Qarnayn Lab: from the means to the proof";
 export const HOME_DESCRIPTION =

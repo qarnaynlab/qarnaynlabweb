@@ -42,7 +42,7 @@ export const FAQS: ReadonlyArray<readonly [string, string]> = [
   ["Do your safety tools make clinical decisions?", "No. Our engines flag risks and explain why; people make the decisions. Projects shown are research prototypes, not medical devices."],
   ["What areas do you work in?", "Health first, starting with medication safety, then AI, education and agriculture."],
   ["Can we partner with you?", "Yes. Hospitals, researchers, funders and partners can reach us through Work with us."],
-  ["How can I follow the work?", "Follow @qarnaynlab on X and Qarnayn Lab on LinkedIn, or write to qarnaynlabs@gmail.com."],
+  ["How can I follow the work?", "Follow @qarnaynlab on X, Qarnayn Lab on LinkedIn and qarnaynlab on GitHub, or write to qarnaynlabs@gmail.com."],
 ];
 
 /* ── SmartVerify ── */
