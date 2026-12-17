@@ -1,4 +1,4 @@
-import { CONTACT_EMAIL, GITHUB_URL, HOME_DESCRIPTION, LINKEDIN_URL, SITE_NAME, SITE_URL, SV_DESCRIPTION, X_URL } from "../seo";
+import { CONTACT_EMAIL, GITHUB_URL, HOME_DESCRIPTION, LINKEDIN_URL, SITE_NAME, SITE_URL, HV_APP_URL, HV_DESCRIPTION, HV_SITE_URL, SV_DESCRIPTION, X_URL } from "../seo";
 import { FAQS, TEAM } from "../data";
 
 /** schema.org data for search engines. Only facts the pages themselves state (no ratings, prices or reviews). */
@@ -83,6 +83,43 @@ export function SmartVerifyJsonLd() {
               applicationCategory: "HealthApplication",
               description: "A medicine-checking app for families in Nigeria. Scan a pack; it checks the pack against that person’s list, then reminds them about doses.",
               url: "https://smartverify-web.vercel.app/",
+              creator: { "@id": ORG_ID },
+            },
+          },
+        ],
+      }}
+    />
+  );
+}
+
+/** The HarvestValue project page. */
+export function HarvestValueJsonLd() {
+  return (
+    <JsonLd
+      data={{
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": `${SITE_URL}/harvestvalue`,
+            url: `${SITE_URL}/harvestvalue`,
+            name: "HarvestValue",
+            description: HV_DESCRIPTION,
+            isPartOf: { "@id": `${SITE_URL}/#website` },
+            breadcrumb: {
+              "@type": "BreadcrumbList",
+              itemListElement: [
+                { "@type": "ListItem", position: 1, name: "Work", item: `${SITE_URL}/#work` },
+                { "@type": "ListItem", position: 2, name: "HarvestValue", item: `${SITE_URL}/harvestvalue` },
+              ],
+            },
+            about: {
+              "@type": "WebApplication",
+              name: "HarvestValue",
+              applicationCategory: "BusinessApplication",
+              description: "A web app that helps smallholder vegetable farmers store, grade and sell their harvest.",
+              url: HV_APP_URL,
+              sameAs: [HV_SITE_URL],
               creator: { "@id": ORG_ID },
             },
           },

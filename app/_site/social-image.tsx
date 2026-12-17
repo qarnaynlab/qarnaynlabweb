@@ -5,6 +5,8 @@ export const socialImageSize = { width: 1200, height: 630 };
 export const homeImageAlt = "Qarnayn Lab: from the means to the proof. Sabab → Ẹ̀rí. Health · AI · Education · Agriculture.";
 export const svImageAlt = "SmartVerify by Qarnayn Lab: check a medicine against the person taking it.";
 
+export const hvImageAlt = "HarvestValue by Qarnayn Lab: store, decide, sell for vegetable farmers in Osun State.";
+
 const splitQ = (ink: string, dot: string, size: number) => (
   <svg width={size} height={size} viewBox="0 0 256 256">
     <path d={Q_PATH} fill={ink} />
@@ -50,6 +52,26 @@ export function svSocialImage() {
           <div style={{ display: "flex" }}>the person taking it.</div>
         </div>
         <div style={{ display: "flex", fontSize: 30, color: "#E6ECDD" }}>Prototype built and tested. App launch in progress.</div>
+      </div>
+    ),
+    socialImageSize,
+  );
+}
+
+/** The card shown when the HarvestValue page is shared. */
+export function hvSocialImage() {
+  return new ImageResponse(
+    (
+      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", background: "#2A6B3F", padding: "64px 72px", color: "#FFFFFF" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 18, fontSize: 34, fontWeight: 700 }}>
+          {splitQ("#F4EEE4", "#5FCFC9", 52)}
+          Qarnayn Lab · HarvestValue
+        </div>
+        <div style={{ display: "flex", flexDirection: "column", fontSize: 92, fontWeight: 800, lineHeight: 1, letterSpacing: -3.5 }}>
+          <div style={{ display: "flex" }}>Store. Decide. Sell.</div>
+          <div style={{ display: "flex", fontSize: 44, fontWeight: 600, letterSpacing: -1, marginTop: 24 }}>For vegetable farmers in Osun State.</div>
+        </div>
+        <div style={{ display: "flex", fontSize: 30, color: "#DDEBDF" }}>Working prototype. Pilot proposed in Osogbo.</div>
       </div>
     ),
     socialImageSize,

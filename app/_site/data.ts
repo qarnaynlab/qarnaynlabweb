@@ -168,3 +168,53 @@ export const SV_CHAPTERS: Chapter[] = [
     next: true,
   },
 ];
+
+/* ── Case studies: the problem, told as a story ── */
+
+export type CaseStudy = {
+  eyebrow: string;
+  heading: string;
+  /** Paragraphs in the second person; the last one is the turn. */
+  scene: string[];
+  /** Says plainly where the story comes from. */
+  note: string;
+  facts: ReadonlyArray<readonly [big: string, text: string]>;
+  source?: { label: string; href?: string };
+  close: string;
+};
+
+export const SV_CASE: CaseStudy = {
+  eyebrow: "The problem, up close",
+  heading: "Eleven at night. A pack in your hand.",
+  scene: [
+    "Your little one has a fever, and it is not coming down. Earlier in the evening you gave her something from the cupboard.",
+    "The chemist down the road is still open. You describe the symptoms, you are handed a pack, you pay, you go home.",
+    "Now, in the dark room, holding that pack, you have one question: is this all right to give her, with what she has already had tonight?",
+    "Nobody at that counter asked you. Nobody checked. And there is no one to call at that hour.",
+  ],
+  note: "This scene is made up to show the problem. It is not a case we recorded.",
+  facts: [
+    ["67.8%", "of people across 91 Nigerian studies (about 37,400 people) said they treat themselves."],
+    ["85.4%", "of 658 pharmacy customers in Ibadan self-medicate, and 60.4% believe over-the-counter drugs are harmless."],
+    ["22.3%", "would simply take more when a medicine did not work. Only 31.6% would see a pharmacist or doctor."],
+  ],
+  source: { label: "Muoka CG et al., Niger Med J, 2026; Ibadan community-pharmacy survey, BMJ Open, 2023" },
+  close: "Self-medication is not the villain. In many places the pharmacy is the nearest clinic. The danger starts at one point: when nobody can check the pack against the person.",
+};
+
+export const HV_CASE: CaseStudy = {
+  eyebrow: "The problem, up close",
+  heading: "You did everything right. The market was already flooded.",
+  scene: [
+    "Imagine you are Kudirat Salami, a tomato farmer in Apaadi, Oyo State. You picked early. You packed with care. You paid for transport.",
+    "Then bad roads and checkpoints held you up. When you finally reach the market, it is already flooded with tomatoes.",
+    "You sell nothing. And you are asked to pay to throw your harvest away.",
+  ],
+  note: "Her account was reported by The ICIR on 4 February 2026. We did not interview her.",
+  facts: [
+    ["Not a bad harvest", "A bad after-harvest. The loss happens in the days after the crop leaves the field."],
+    ["3 things missing", "A safe place to wait, an honest record of quality, and a buyer who is ready."],
+  ],
+  source: { label: "The ICIR, 4 February 2026" },
+  close: "With a cold room nearby she could have waited. With a grade she could have shown her quality. With a buyer ready she would have been paid, not charged. That is what HarvestValue is for.",
+};

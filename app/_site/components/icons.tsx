@@ -37,6 +37,19 @@ export function SvShield({ className, gradientId }: { className?: string; gradie
   );
 }
 
+/** HarvestValue's mark: two bars and a crossbar on a leaf-green tile. */
+export function HvMark({ className }: { className?: string }) {
+  return (
+    <svg className={className} viewBox="0 0 48 48" aria-hidden="true">
+      <rect width="48" height="48" rx="12" fill="#2A6B3F" />
+      <rect x="13" y="11" width="6" height="26" rx="1.5" fill="#fff" />
+      <rect x="29" y="11" width="6" height="26" rx="1.5" fill="#fff" />
+      <rect x="19" y="19.4" width="10" height="3.2" fill="#fff" />
+      <rect x="19" y="25.4" width="10" height="3.2" fill="#fff" />
+    </svg>
+  );
+}
+
 /** A 24×24 line icon; its stroke comes from the parent's CSS. */
 export function LineIcon({ children }: { children: ReactNode }) {
   return <svg viewBox="0 0 24 24">{children}</svg>;
