@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { ViewTransition } from "react";
 import { SiteFooter } from "./_site/components/site-footer";
 import { SiteHeader } from "./_site/components/site-header";
+import { Reveals } from "./_site/components/reveals";
 import { Cursor, ScrollProgress, SiteMotion } from "./_site/components/site-motion";
 import { OrganizationJsonLd } from "./_site/components/structured-data";
 import { EARLY_MOTION_SCRIPT } from "./_site/motion";
@@ -46,6 +47,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <SiteFooter />
         <Cursor />
         <SiteMotion />
+        <Reveals />
         <OrganizationJsonLd />
       </body>
     </html>
