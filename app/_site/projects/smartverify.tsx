@@ -1,4 +1,4 @@
-import { CONTACT_EMAIL } from "../seo";
+import { CONTACT_EMAIL, SV_SITE_URL } from "../seo";
 import { Q_PATH, SvShield } from "../components/icons";
 import { SV_CASE, SV_CHAPTERS, SV_CHECKS } from "../data";
 import type { Project } from "./types";
@@ -90,7 +90,7 @@ export const smartverify: Project = {
     status: "Prototype built and tested. App launch in progress.",
     ctas: [
       { label: "Try it with us", href: "#sv-try", kind: "primary" },
-      { label: "Work with us", href: "/#contact", kind: "secondary" },
+      { label: "Project website ↗", href: SV_SITE_URL, external: true, kind: "secondary" },
     ],
     stage: <SvStage />,
   },
@@ -139,6 +139,7 @@ export const smartverify: Project = {
       { label: "Ask to try it", href: `mailto:${CONTACT_EMAIL}?subject=I%20would%20like%20to%20try%20SmartVerify`, kind: "primary" },
       { label: "Work with us", href: "/#contact", kind: "secondary" },
     ],
+    image: { src: "/smartverify/welcome.webp", alt: "The SmartVerify welcome screen: Take the right medicine, the right way, at the right time, and carry your list.", width: 600, height: 1304, portrait: true },
   },
   status: {
     columns: [

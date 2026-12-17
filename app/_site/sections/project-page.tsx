@@ -188,7 +188,16 @@ function TryIt({ p }: { p: Project }) {
               ))}
             </div>
           </div>
-          {a.image && <Image className="hv-live-img" src={a.image.src} alt={a.image.alt} width={a.image.width} height={a.image.height} sizes="(max-width: 760px) 90vw, 520px" />}
+          {a.image && (
+            <Image
+              className={a.image.portrait ? "hv-live-img is-portrait" : "hv-live-img"}
+              src={a.image.src}
+              alt={a.image.alt}
+              width={a.image.width}
+              height={a.image.height}
+              sizes={a.image.portrait ? "240px" : "(max-width: 760px) 90vw, 520px"}
+            />
+          )}
         </div>
       </div>
     </section>

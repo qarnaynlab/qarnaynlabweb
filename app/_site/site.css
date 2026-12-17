@@ -471,6 +471,7 @@ a.pcard:hover .plink .ar{transform:translateX(5px)}
 .hv-live{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;padding:clamp(24px,4vw,48px);border-radius:28px;background:var(--surface);border:1px solid var(--line)}
 .hv-live-copy{display:grid;gap:18px;justify-items:start}
 .hv-live-img{width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#0B120F}
+.hv-live-img.is-portrait{width:min(100%,240px);height:auto;justify-self:center;background:none;border-radius:22px;box-shadow:0 24px 48px -24px rgba(30,26,22,.45)}
 .hv-list{margin:0;padding-left:18px;display:grid;gap:8px;color:var(--ink2)}
 
 @media (max-width:1068px){.hv-roles{grid-template-columns:repeat(2,minmax(0,1fr))}.hv-live{grid-template-columns:1fr}.hv-stage{min-height:360px}}

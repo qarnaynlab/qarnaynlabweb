@@ -26,6 +26,8 @@ export const SV_TITLE = "SmartVerify · Qarnayn Lab";
 export const SV_DESCRIPTION =
   "A medicine-checking app for families in Nigeria. Scan a pack; it checks the pack against that person’s list, then reminds them about doses. How it went from research to Ẹ̀rí.";
 
+export const SV_SITE_URL = "https://smartverify-web.vercel.app/";
+
 export const HV_TITLE = "HarvestValue · Qarnayn Lab";
 export const HV_DESCRIPTION =
   "A web app that helps smallholder vegetable farmers in Osun State keep their harvest safe in a partner cold room, know its grade and sell to a verified buyer. Working prototype; pilot proposed.";

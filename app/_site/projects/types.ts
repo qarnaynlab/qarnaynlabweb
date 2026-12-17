@@ -30,7 +30,7 @@ export type Access = {
   text: string;
   ctas: Cta[];
   stores?: { playStore?: string; appStore?: string };
-  image?: { src: string; alt: string; width: number; height: number };
+  image?: { src: string; alt: string; width: number; height: number; /** A phone screen: shown small and centred. */ portrait?: boolean };
 };
 
 export type StatusColumn = { label: string; title: string; items: string[] };
