@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { CSSProperties } from "react";
-import { SvShield } from "../components/icons";
+import { HvMark, SvShield } from "../components/icons";
 
 const d = (s: string) => ({ "--d": s }) as CSSProperties;
 
@@ -66,7 +66,31 @@ export function Work() {
               </span>
             </div>
           </Link>
-          <article className="pcard" data-r style={d(".08s")}>
+          <Link className="pcard" href="/harvestvalue" data-cursor="view" data-r style={d(".08s")}>
+            <div className="band">
+              <span className="bg" style={{ background: "#2A6B3F" }}>
+                <svg className="svridge" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M0 120C160 80 300 110 440 90S700 50 860 90S1080 120 1200 96V220H0Z" fill="#337A4B" />
+                  <path d="M0 170C200 140 420 170 620 156S980 134 1200 160V220H0Z" fill="#245C37" />
+                </svg>
+              </span>
+              <HvMark className="svlogo" />
+              <h3 className="n" style={{ margin: 0 }}>
+                HarvestValue
+              </h3>
+            </div>
+            <div className="pbody">
+              <p>A web app for smallholder vegetable farmers in Osun State: keep the harvest safe in a cold room, know its grade, and sell to a verified buyer.</p>
+              <span className="status" style={{ background: "var(--soft)", color: "var(--proofText)" }}>
+                <span className="d" />
+                Working prototype. Pilot proposed.
+              </span>
+              <span className="plink" style={{ color: "var(--proofText)" }}>
+                See the project <span className="ar" aria-hidden="true">→</span>
+              </span>
+            </div>
+          </Link>
+          <article className="pcard" data-r style={d(".16s")}>
             <div className="band">
               <span className="bg" style={{ background: "#1B4F8A" }} />
               <span className="m" style={{ background: "#fff" }} />
@@ -84,7 +108,7 @@ export function Work() {
               </span>
             </div>
           </article>
-          <article className="pcard" data-r style={d(".16s")}>
+          <article className="pcard" data-r style={d(".24s")}>
             <div className="band">
               <span className="bg" style={{ background: "#1E1A16" }} />
               <span className="m" style={{ background: "#1E8C8A" }} />

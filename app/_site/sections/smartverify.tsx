@@ -1,7 +1,8 @@
 import Link from "next/link";
 import type { CSSProperties } from "react";
+import { CaseStory } from "./case-story";
 import { ExternalLink, Q_PATH, SvShield } from "../components/icons";
-import { SV_CHAPTERS, SV_CHECKS } from "../data";
+import { SV_CASE, SV_CHAPTERS, SV_CHECKS } from "../data";
 
 const d = (s: string) => ({ "--d": s }) as CSSProperties;
 const SV_SITE = "https://smartverify-web.vercel.app/";
@@ -263,6 +264,7 @@ export function SmartVerifyPage() {
     <div className="sv">
       <SvHero />
       <HowItHelps />
+      <CaseStory study={SV_CASE} id="sv-case" />
       <Story />
       <NextProject />
     </div>
