@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import { useRouter } from "next/navigation";
-import { $, $$, clamp, motionOn, scope, scrollToId, watchReveals } from "../motion";
+import { $, $$, clamp, motionOn, scope, scrollToId } from "../motion";
 import { STEPS } from "../data";
 
 /**
@@ -24,7 +24,6 @@ export function HomeMotion() {
     s.on(window, "hashchange", () => {
       if (location.hash === "#smartverify") router.replace("/smartverify");
     });
-    watchReveals(s);
     const desktop = matchMedia("(min-width:1069px)");
 
     /* ── Method steps ── */

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { $, $$, clamp, motionOn, scope, watchReveals } from "../motion";
+import { $, $$, clamp, motionOn, scope } from "../motion";
 
 /**
  * The SmartVerify page's behaviour: the phone rises and its checks tick in,
@@ -12,7 +12,6 @@ export function SvMotion() {
   useEffect(() => {
     const html = document.documentElement;
     const s = scope();
-    watchReveals(s);
 
     /* Entrance: phone, checks, floating chips. */
     const raf = requestAnimationFrame(() =>

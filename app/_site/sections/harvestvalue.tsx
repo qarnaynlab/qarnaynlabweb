@@ -1,8 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { CaseStory } from "./case-story";
+import { MethodStory } from "./method-story";
 import type { CSSProperties } from "react";
-import { HV_CASE } from "../data";
+import { HV_CASE, HV_CHAPTERS } from "../data";
 import { ExternalLink, HvMark } from "../components/icons";
 import { HV_APP_URL, HV_SITE_URL } from "../seo";
 
@@ -272,6 +273,7 @@ export function HarvestValuePage() {
       <Screens />
       <Live />
       <Status />
+      <MethodStory chapters={HV_CHAPTERS} project="HarvestValue" id="hv-where" />
       <NextProject />
     </div>
   );

@@ -218,3 +218,98 @@ export const HV_CASE: CaseStudy = {
   source: { label: "The ICIR, 4 February 2026" },
   close: "With a cold room nearby she could have waited. With a grade she could have shown her quality. With a buyer ready she would have been paid, not charged. That is what HarvestValue is for.",
 };
+
+export const HV_CHAPTERS: Chapter[] = [
+  {
+    k: "01",
+    title: "Research",
+    status: "Done",
+    heading: "Where the harvest loses its value.",
+    body: "We started from one question: how can a digital platform improve market access, price transparency and trust between smallholder farmers and produce traders, so less is lost after harvest and more becomes income? SDG 1, No Poverty, was too big on its own, so we asked whose income is lost to something fixable.",
+    items: [
+      "Smallholder farmers, then the point in the chain where value leaks: after harvest.",
+      "Tomato and pepper, because they spoil fastest.",
+      "Most of the loss is not produce thrown away. It is produce sold cheap or downgraded, so we built for timing and price, not just storage.",
+    ],
+  },
+  {
+    k: "02",
+    title: "Identify",
+    status: "Done",
+    heading: "The gap: nowhere to wait, no honest record, no ready buyer.",
+    body: "The moment a farmer harvests, the clock starts. Sell now at whatever price the market gives, store if there is anywhere safe, or travel and hope it arrives before it spoils. They are betting blindfolded.",
+    items: [
+      "A safe place to wait. Time is what lets a fair price happen.",
+      "An honest record of quality that a buyer can trust.",
+      "A buyer who is ready at the right moment.",
+    ],
+  },
+  {
+    k: "03",
+    title: "Plan",
+    status: "Done",
+    heading: "Rules we set before building.",
+    body: "We wrote the plan and the rules first, and agreed them before any screen was built.",
+    items: [
+      "What a farmer says, what the facility counted and what we calculated are labelled differently. Nothing is dressed up.",
+      "The farmer stays in control: crates leave storage only with their one-time code.",
+      "A grade belongs to the crates on a date, never to the farmer. No farmer scores or rankings.",
+      "No AI makes the final call. A person confirms every grade.",
+      "No payments: farmer and buyer agree payment directly, and the app records the agreed price only.",
+    ],
+  },
+  {
+    k: "04",
+    title: "Design",
+    status: "Done",
+    heading: "One app, five roles, one next step.",
+    body: "Each person goes straight to their own home: farmers to Today, helpers to the farmers they help, facility staff to the facility, buyers to Find supply, admins to the review queue.",
+    items: [
+      "Big numbers and one next step for a farmer on a phone.",
+      "A tablet view for the operator standing at the cold room.",
+      "Grades and advice written in plain words, with the reasons. “Not enough evidence” when we cannot be sure.",
+      "Loading, empty, error and offline states designed for every screen.",
+    ],
+  },
+  {
+    k: "05",
+    title: "Build",
+    status: "Done",
+    heading: "Store, count, grade, list, hold, release.",
+    body: "The full journey of a harvest works end to end in the web app.",
+    items: [
+      "Farmers, buyers and facility staff create their own accounts. Helpers join by invite from a farmer.",
+      "The facility counts crates in. Only that count becomes stock that can be sold.",
+      "Grades A to D against a crop checklist, approved by the facility.",
+      "Verified buyers see crop, grade, quantity and place, never the farmer’s name.",
+      "Release only with the farmer’s one-time code.",
+    ],
+  },
+  {
+    k: "06",
+    title: "Test & share",
+    status: "Tested",
+    heading: "Walked through end to end. Not yet with real farmers.",
+    body: "The team has walked one harvest through the hosted app, from sign-up to release with the code. No farmer has used it yet, and we say so.",
+    items: [
+      "Automated tests on a real database, plus a browser check of the main journey.",
+      "A full walk-through on the hosted app by the team: sign-up, storage, grading, a buyer deal and release.",
+      "A project website and a live app anyone can open.",
+    ],
+    link: { href: "https://harvestvalue.netlify.app/sign-in", label: "harvestvalue.netlify.app ↗", external: true },
+  },
+  {
+    k: "Next",
+    title: "Pilot",
+    status: "Proposed",
+    heading: "A six-month pilot in Osogbo.",
+    body: "Four steps with a checkpoint after each: prepare with farmer groups, storage sites and buyers; build; use it for real; then compare what farmers earn from stored and unstored crops and decide honestly whether to scale, adapt or stop.",
+    items: [
+      "A cold-room partner, a farmer group and buyers, none of them confirmed yet.",
+      "AI-assisted grading from a phone photo, always confirmed by a person.",
+      "Open to funders, partners and graders who want to help.",
+    ],
+    link: { href: "/#contact", label: "Work with us →", external: false },
+    next: true,
+  },
+];
