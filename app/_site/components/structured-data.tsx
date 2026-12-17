@@ -1,4 +1,4 @@
-import { CONTACT_EMAIL, GITHUB_URL, HOME_DESCRIPTION, LINKEDIN_URL, SITE_NAME, SITE_URL, HV_APP_URL, HV_DESCRIPTION, HV_SITE_URL, SV_DESCRIPTION, X_URL } from "../seo";
+import { CONTACT_EMAIL, GITHUB_URL, HOME_DESCRIPTION, LINKEDIN_URL, SITE_NAME, SITE_URL, HV_APP_URL, HV_DESCRIPTION, HV_SITE_URL, SV_DESCRIPTION, SV_SITE_URL, X_URL } from "../seo";
 import { FAQS, TEAM } from "../data";
 
 /** schema.org data for search engines. Only facts the pages themselves state (no ratings, prices or reviews). */
@@ -82,7 +82,7 @@ export function SmartVerifyJsonLd() {
               name: "SmartVerify",
               applicationCategory: "HealthApplication",
               description: "A medicine-checking app for families in Nigeria. Scan a pack; it checks the pack against that person’s list, then reminds them about doses.",
-              url: "https://smartverify-web.vercel.app/",
+              url: SV_SITE_URL,
               creator: { "@id": ORG_ID },
             },
           },
