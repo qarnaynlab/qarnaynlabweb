@@ -91,7 +91,7 @@ h1,h2,h3,p{margin:0}
 .fact i svg{width:22px;height:22px;fill:none;stroke:var(--proofLight);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .fact b{display:block;font-weight:600;font-size:17px}.fact span{font-size:14px;color:var(--mutedDark)}
 .statement{font-family:var(--display);font-weight:700;font-size:clamp(28px,3.4vw,44px);line-height:1.18;letter-spacing:-.02em;max-width:960px;margin:56px 0 48px;text-wrap:balance}
-.statement .wd{color:#5A5148;transition:color .45s var(--out)}
+.statement .wd{color:#8F867B;transition:color .45s var(--out)}
 .statement .wd.lit{color:var(--ondepth)}
 .statement .wd.lit.acc{color:var(--proofLight)}
 .names{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
@@ -260,7 +260,7 @@ a.pcard:hover .plink .ar{transform:translateX(5px)}
 .sbar{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700}
 .sbar i{width:84px;height:22px;border-radius:12px;background:#0E120C}
 .who{justify-self:start;display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:4px 10px 4px 4px;border-radius:999px;background:rgba(255,255,255,.16)}
-.who em{font-style:normal;width:20px;height:20px;border-radius:50%;background:rgba(255,255,255,.3);font-size:9px;display:flex;align-items:center;justify-content:center}
+.who em{font-style:normal;width:20px;height:20px;border-radius:50%;background:#2F6B4A;font-size:9px;display:flex;align-items:center;justify-content:center}
 .verdict{display:flex;gap:10px;align-items:flex-start}
 .verdict .ok{flex:none;width:34px;height:34px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}
 .verdict h4{margin:0;font-family:'Plus Jakarta Sans',var(--sans);font-weight:800;font-size:17px;line-height:1.2;letter-spacing:-.02em}
@@ -307,8 +307,8 @@ a.pcard:hover .plink .ar{transform:translateX(5px)}
 .next:hover .go{transform:translateX(6px)}
 
 /* Reveal (progressive: only with motion on, starts visible-ish) */
-.motion [data-r]{opacity:.2;transform:translateY(28px);transition:opacity .9s var(--out),transform 1.1s var(--out);transition-delay:var(--d,0s)}
-.motion [data-r].in{opacity:1;transform:none}
+.motion [data-r]{transform:translateY(28px);transition:transform 1.1s var(--out);transition-delay:var(--d,0s)}
+.motion [data-r].in{transform:none}
 /* Load sequence */
 .motion .hero .h1 .li{transform:translateY(105%);transition:transform 1.1s var(--out)}
 .motion .hero .h1 .ln:nth-child(2) .li{transition-delay:.09s}

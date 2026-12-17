@@ -200,7 +200,7 @@ export function LivingValley() {
         const r = hero.getBoundingClientRect();
         W = Math.max(320, Math.round(r.width));
         H = Math.max(480, Math.round(r.height));
-        dpr = Math.min(2, devicePixelRatio || 1);
+        dpr = Math.min(1.5, devicePixelRatio || 1);
         cv.width = W * dpr;
         cv.height = H * dpr;
         /* sky */
@@ -668,7 +668,7 @@ export function LivingValley() {
       const kind = KINDS[c.dataset.kind ?? ""];
       const g = c.getContext("2d");
       if (!kind || !g) return;
-      const dpr = Math.min(2, devicePixelRatio || 1);
+      const dpr = Math.min(1.5, devicePixelRatio || 1);
       c.width = 520 * dpr;
       c.height = 520 * dpr;
       g.setTransform(dpr, 0, 0, dpr, 0, 0);
