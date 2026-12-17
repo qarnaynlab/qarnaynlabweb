@@ -303,7 +303,7 @@ a.pcard:hover .plink .ar{transform:translateX(5px)}
 .track em{font-style:normal;font-size:13px}
 .next{text-decoration:none;color:#F4EEE4;border-radius:28px;overflow:hidden;background:#1B4F8A;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;padding:40px 48px}
 .next b{display:block;font-family:var(--display);font-weight:800;font-size:44px;letter-spacing:-.03em}
-.next .go{width:64px;height:64px;border-radius:50%;background:#fff;color:#1B4F8A;display:flex;align-items:center;justify-content:center;font-size:26px;transition:transform .4s var(--out)}
+.next .go{width:64px;height:64px;border-radius:50%;background:#fff;color:var(--nx,#1B4F8A);display:flex;align-items:center;justify-content:center;font-size:26px;transition:transform .4s var(--out)}
 .next:hover .go{transform:translateX(6px)}
 
 /* Reveal (progressive: only with motion on, starts visible-ish) */
@@ -454,14 +454,17 @@ a.pcard:hover .plink .ar{transform:translateX(5px)}
 @media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
 
 /* ── HarvestValue page ── */
-.hv-hero{background:#2A6B3F}
 .hv-stage{position:relative;display:flex;justify-content:center;align-items:center;min-height:420px}
 .hv-laptop{width:100%;max-width:560px;height:auto;border-radius:14px;border:8px solid #1C2618;background:#1C2618;box-shadow:0 30px 60px -24px rgba(0,0,0,.55)}
 .hv-phone{position:absolute;right:0;bottom:-8px;width:clamp(120px,15vw,170px);height:auto;border-radius:20px;border:7px solid #1C2618;background:#1C2618;box-shadow:0 24px 48px -16px rgba(0,0,0,.6)}
-.hv-shots{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr) minmax(0,.45fr);gap:20px;align-items:end}
-.hv-shots figure{margin:0;display:grid;gap:10px}
-.hv-shots img{width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:var(--surface)}
-.hv-shots figcaption{font:400 13px var(--mono);color:var(--muted)}
+.shot-group{margin-top:28px}
+.shot-title{margin:0 0 16px;font-family:var(--display);font-weight:700;font-size:20px;letter-spacing:-.01em}
+.hv-shots{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;align-items:flex-end}
+.shot{margin:0;display:grid;gap:10px;flex:0 1 auto}
+.shot img{width:100%;height:auto;border-radius:18px;background:var(--surface)}
+.shot img.framed{border:1px solid var(--line);border-radius:16px}
+.shot figcaption{font:400 13px var(--mono);color:var(--muted)}
+.k-laptop{width:min(100%,560px)}.k-tablet{width:min(100%,300px)}.k-phone{width:min(100%,200px)}.k-phone-lg{width:min(100%,230px)}
 .hv-roles{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
 .hv-roles li{display:grid;gap:6px;align-content:start;padding:16px;border-radius:18px;background:var(--surface);border:1px solid var(--line)}
 .hv-roles b{font-family:var(--display);font-weight:700;font-size:17px}.hv-roles span{font-size:14px;color:var(--ink2)}
@@ -469,9 +472,9 @@ a.pcard:hover .plink .ar{transform:translateX(5px)}
 .hv-live-copy{display:grid;gap:18px;justify-items:start}
 .hv-live-img{width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#0B120F}
 .hv-list{margin:0;padding-left:18px;display:grid;gap:8px;color:var(--ink2)}
-.next-sv{background:#2A6B3F}.next-sv .go{color:#2A6B3F}
-@media (max-width:1068px){.hv-roles{grid-template-columns:repeat(2,minmax(0,1fr))}.hv-live{grid-template-columns:1fr}.hv-stage{min-height:360px}.hv-shots{grid-template-columns:1fr 1fr}}
-@media (max-width:760px){.hv-shots{grid-template-columns:1fr}.hv-shots figure:nth-child(3) img{max-width:220px}.hv-roles{grid-template-columns:1fr}.hv-phone{width:112px}}
+
+@media (max-width:1068px){.hv-roles{grid-template-columns:repeat(2,minmax(0,1fr))}.hv-live{grid-template-columns:1fr}.hv-stage{min-height:360px}}
+@media (max-width:760px){.hv-roles{grid-template-columns:1fr}.hv-phone{width:112px}}
 
 /* ── Case study ── */
 .case{border-radius:28px;background:var(--surface);border:1px solid var(--line);padding:clamp(24px,5vw,56px);display:grid;gap:clamp(24px,3vw,40px)}
