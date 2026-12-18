@@ -41,7 +41,7 @@ function AccessButton({ cta }: { cta: Cta }) {
 
 function Hero({ p }: { p: Project }) {
   return (
-    <section style={{ padding: "8px 0 0" }} aria-labelledby={`${p.slug}-h`}>
+    <section className="pp-hero" aria-labelledby={`${p.slug}-h`}>
       <div className="wrap">
         <div className="sv-hero" data-dark style={{ background: p.theme.hero }}>
           <svg className="sv-hero-ridge" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
@@ -125,7 +125,7 @@ function ShotFigure({ s, i }: { s: Shot; i: number }) {
 function TheApp({ p }: { p: Project }) {
   const id = `${p.slug}-app`;
   return (
-    <section className="sec" aria-labelledby={id} style={{ paddingTop: 0 }}>
+    <section className="sec" aria-labelledby={id}>
       <div className="wrap">
         <div className="sec-head">
           <span className="eyebrow">The app</span>
@@ -163,7 +163,7 @@ function TryIt({ p }: { p: Project }) {
   const a = p.access;
   const id = `${p.slug}-try`;
   return (
-    <section className="sec" aria-labelledby={id} style={{ paddingTop: 0 }}>
+    <section className="sec" aria-labelledby={id}>
       <div className="wrap">
         <div className="hv-live" data-r>
           <div className="hv-live-copy">
@@ -207,7 +207,7 @@ function TryIt({ p }: { p: Project }) {
 function HonestStatus({ p }: { p: Project }) {
   const id = `${p.slug}-status`;
   return (
-    <section className="sec" aria-labelledby={id} style={{ paddingTop: 0 }}>
+    <section className="sec" aria-labelledby={id}>
       <div className="wrap">
         <div className="sec-head">
           <span className="eyebrow">Honest status</span>
@@ -238,7 +238,7 @@ function HonestStatus({ p }: { p: Project }) {
 
 function NextProject({ p }: { p: Project }) {
   return (
-    <section style={{ paddingBottom: "clamp(88px,10vw,140px)" }} aria-label="Next project">
+    <section className="pp-next" aria-label="Next project">
       <div className="wrap">
         <Link className="next" href={p.next.href} data-cursor="view" style={{ background: p.theme.next, "--nx": p.theme.next } as CSSProperties}>
           <div>
@@ -260,7 +260,7 @@ function NextProject({ p }: { p: Project }) {
 /** The locked order of a project page. Every project uses it; only the content changes. */
 export function ProjectPage({ project: p }: { project: Project }) {
   return (
-    <div className="sv hv">
+    <div className="sv hv project">
       <Hero p={p} />
       <CaseStory study={p.problem} id={`${p.slug}-case`} />
       <HowItHelps p={p} />

@@ -492,3 +492,9 @@ a.pcard:hover .plink .ar{transform:translateX(5px)}
 .case-src{font:400 12px/1.5 var(--mono);color:var(--muted)}.case-src a{color:var(--proofText)}
 .case-close{border-top:1px solid var(--line);padding-top:24px;font-size:clamp(17px,1.5vw,19px);color:var(--ink2);max-width:820px}
 @media (max-width:1068px){.case-body{grid-template-columns:1fr}}
+
+/* Project pages: one even rhythm between sections (neighbouring paddings add up, so each side is half the gap) */
+.project .sec{padding:clamp(28px,4vw,44px) 0}
+.project .sec-head{margin-bottom:clamp(24px,3.5vw,40px)}
+.project .pp-hero{padding:8px 0 clamp(28px,4vw,44px)}
+.project .pp-next{padding:clamp(28px,4vw,44px) 0 clamp(72px,8vw,112px)}
