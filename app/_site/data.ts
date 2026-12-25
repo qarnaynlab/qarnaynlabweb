@@ -143,7 +143,7 @@ export const SV_CHAPTERS: Chapter[] = [
     k: "06",
     title: "Test & share",
     status: "Tested",
-    heading: "Tested end to end. Now in people’s hands.",
+    heading: "Tested end to end. Not yet with real families.",
     body: "Every change runs the full test suite before it lands.",
     items: [
       "Automated tests on a real database, plus one test that walks the whole journey, sign-up to reminder.",
